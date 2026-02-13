@@ -17,3 +17,4 @@ You can support the development of VisionCamera by [sponsoring **@mrousavy** on 
 > See [this issue](https://github.com/react-native-community/react-native-camera/issues/3000) for more details.
 # branch1: первое изменение
 branch1: второе изменение
+branch1: третье изменение
